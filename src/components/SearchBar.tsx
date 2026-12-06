@@ -14,22 +14,18 @@ export default function SearchBar(
     const theme = useTheme()
 
     return (
-        <View style={styles.container}>
+        <View style={[styles.container, {backgroundColor: theme.secondary, borderColor: theme.border}]}>
             <Ionicons name='search' size={20} color={theme.textSecondary} />
-            <TextInput placeholder={placeholder} placeholderTextColor={theme.textSecondary} style={[styles.input, {color: theme.text}]} value={value} onChangeText={onChangeText} />
-            {onClose ? (
-                <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel="Fermer la recherche"
-                    onPress={onClose}
-                    hitSlop={8}
-                    style={styles.closeButton}
-                >
-                    <Ionicons name="close" size={20} color={theme.primary} />
-                </Pressable>
-            ) : (
-                <Ionicons name='options-outline' size={20} color={theme.primary} />
-            )}
+            <TextInput
+                accessibilityLabel="Rechercher par titre, auteur ou format"
+                placeholder={placeholder}
+                placeholderTextColor={theme.textSecondary}
+                style={[styles.input, {color: theme.text}]}
+                value={value}
+                onChangeText={onChangeText}
+                returnKeyType="search"
+                autoCapitalize="none"
+            />
         </View>
     )
 }
@@ -38,17 +34,15 @@ const styles = StyleSheet.create({
     container: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#F4EDE3',
+        borderWidth: StyleSheet.hairlineWidth,
         borderRadius: 14,
         paddingHorizontal: 14,
+        marginVertical: 12,
         height: 48,
         gap: 10
     },
     input: {
         flex: 1,
         fontSize: 14
-    },
-    closeButton: {
-        borderRadius: 16,
     }
 })

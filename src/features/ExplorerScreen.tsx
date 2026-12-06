@@ -1,11 +1,7 @@
-import { useTheme } from '@/hooks/use-theme'
-import { View, Text, StyleSheet } from 'react-native'
-import { ScreenContainer } from 'react-native-screens'
-
+import ScreenContainer from "@/components/ScreenContainer";
+import { Text, View } from "react-native";
 
 export default function ExplorerScreen() {
-    const theme = useTheme()
-    
     return (
         <ScreenContainer>
             <View style={{justifyContent: 'center', alignItems: 'center'}}>
@@ -15,5 +11,3 @@ export default function ExplorerScreen() {
 
     )
 }
-
-const styles = StyleSheet.create({})
