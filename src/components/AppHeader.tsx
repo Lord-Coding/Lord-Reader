@@ -42,15 +42,19 @@ export default function AppHeader({
         <View style={styles.container}>
             <View style={styles.brandRow}>
                 <View style={styles.logo}>
-                    <Image />
+                    <Image
+                        accessibilityLabel="Logo de LordReader"
+                        source={require("@/assets/images/logo.png")}
+                        contentFit="contain"
+                        style={styles.logoImage}
+                    />
                 </View>
                 <View>
                     <Text style={[styles.brand, {color: theme.text}]}>LordReader</Text>
-                    <Text style={[styles.subtitle, {color: theme.textSecondary}]}>AppHeader</Text>
                 </View>
             </View>
             <View style={styles.actions}>
-                <RipplePressable 
+                <RipplePressable
                     accessibilityRole="button"
                     accessibilityLabel={`Passer au thème ${mode === "dark" ? "clair" : "sombre"}`}
                     onPress={onThemePress}
@@ -64,7 +68,20 @@ export default function AppHeader({
                         />
                     </Animated.View>
                 </RipplePressable>
-                <RipplePressable 
+                <RipplePressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Ajouter une oeuvre à la bibliothèque"
+                    style={styles.actionButton}
+                >
+                    <Animated.View style={animatedIconStyle}>
+                        <Feather
+                            name="plus-circle"
+                            color={theme.text}
+                            size={22}
+                        />
+                    </Animated.View>
+                </RipplePressable>
+                <RipplePressable
                     accessibilityRole="button"
                     accessibilityLabel={searchVisible ? "Fermer la recherche" : "Ouvrir la recherche"}
                     onPress={onSearchPress}
@@ -92,11 +109,15 @@ const styles = StyleSheet.create({
         gap: 9
     },
     logo: {
-        width: 38,
-        height: 38,
+        width: 50,
+        height: 50,
         borderRadius: 13,
         alignItems: 'center',
         justifyContent: 'center'
+    },
+    logoImage: {
+        width: 40,
+        height: 40,
     },
     brand: {
         fontSize: 17,
