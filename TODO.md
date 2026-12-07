@@ -33,7 +33,8 @@ Les tâches sont classées par priorité et par dépendance. Avancer dans l'ordr
 - [ ] Lire les métadonnées et les couvertures EPUB.
 - [ ] Lire les informations de base des PDF.
 - [ ] Permettre de supprimer un livre et ses données liées sans laisser de fichier orphelin.
-- [ ] Créer l'écran Bibliothèque avec liste, grille, recherche locale, tri et filtres.
+- [x] Créer l'écran Bibliothèque de démonstration avec affichage en liste ou en grille, recherche locale par titre/auteur/format et filtres.
+- [ ] Ajouter le tri de la bibliothèque par date, titre et auteur.
 - [ ] Ajouter des états de chargement, erreur, bibliothèque vide et absence de résultats.
 
 ### Lecture PDF et EPUB
@@ -49,11 +50,12 @@ Les tâches sont classées par priorité et par dépendance. Avancer dans l'ordr
 
 - [ ] Définir les routes Expo Router pour Accueil, Bibliothèque, Lecteur, Favoris, Collections, Recherche, Paramètres et À propos.
 - [ ] Construire la navigation mobile principale avec les onglets et les transitions adaptées.
-- [ ] Créer les composants réutilisables de livre : couverture, carte, ligne, grille et détails.
+- [x] Créer un composant réutilisable de carte de livre avec couverture, affichage en grille ou en liste.
 - [ ] Créer les composants d'interface communs : en-tête, conteneur, modal, chargement, erreur et état vide.
-- [ ] Créer l'écran Accueil avec reprise de lecture, livres récents et livres récemment importés.
+- [x] Créer l'écran Accueil de démonstration avec reprise de lecture, six livres récemment ouverts et huit ajouts récents.
+- [x] Centraliser vingt livres et leurs données de démonstration dans `src/constants/data.ts`, avec leurs couvertures.
 - [ ] Créer les écrans Favoris et Collections, avec création, modification et suppression de collections.
-- [ ] Ajouter la recherche par titre et auteur.
+- [x] Ajouter la recherche locale par titre, auteur et format.
 - [ ] Vérifier les zones sûres, tailles tactiles, petits écrans et tablettes.
 
 ## P1 — État applicatif et préférences
